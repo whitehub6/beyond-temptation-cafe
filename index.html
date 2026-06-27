@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link class="favicon" rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Café Beyond Temptation | Hanuman Road, Vile Parle East</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Header/Logo Area -->
+    <header class="teas-header">
+      <div class="teas-header__inner">
+        <div class="teas-header__logo-container">
+          <a href="/" class="teas-logo">BEYOND TEMPTATION</a>
+          <span class="teas-logo__subtitle">CADBEE &middot; COFFEE &middot; SHAKES</span>
+        </div>
+        <nav class="teas-nav">
+          <ul class="teas-nav__list">
+            <li><a href="#featured">Specials</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#beverages">Drinks</a></li>
+            <li>
+              <button class="cart-trigger-btn" id="cartTrigger" aria-label="Open Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display: block; margin: 0;"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                <span class="cart-badge" id="cartBadge">0</span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+ 
+    <!-- Intro / About Section (Hero Banner with Background Text) -->
+    <section class="teas-section teas-section__intro has-bg">
+      <div class="teas-hero-overlay"></div>
+      <div class="teas-section__inner">
+        <div class="teas-section__intro-left reveal">
+          <h1 class="hero-tagline">Specialty Chocolate Shakes,<span>Mastanis & Fast Food</span></h1>
+          <p>
+            Welcome to Café Beyond Temptation, Hanuman Road's ultimate snack and shake escape. Nestled in the heart of Vile Parle East, our cozy space blends rich chocolatey aromas with high-quality fast food. We are home to the legendary thick Cadbee chocolate shakes, creamy Mastanis, gourmet double-patty cheese burgers, pizzas, and hot momos. Sit back, catch up with friends, and indulge in creations that are truly beyond temptation.
+          </p>
+        </div>
+        <div class="teas-section__intro-right-spacer"></div>
+      </div>
+
+      <!-- Horizontal Info Bar at the bottom of Hero -->
+      <div class="teas-hero-infobar reveal">
+        <div class="infobar-item">
+          <span class="infobar-label">Timings</span>
+          <span class="infobar-value">Everyday &middot; 11:00 AM - 11:00 PM</span>
+        </div>
+        <div class="infobar-divider"></div>
+        <div class="infobar-item">
+          <span class="infobar-label">Contact</span>
+          <span class="infobar-value">+91 98927 22121 &middot; <a href="mailto:contact@beyondtemptationvp.in" title="Email Cafe">contact@beyondtemptationvp.in</a></span>
+        </div>
+        <div class="infobar-divider"></div>
+        <div class="infobar-item">
+          <span class="infobar-label">Location</span>
+          <span class="infobar-value"><a href="#contact">Hanuman Road, Vile Parle (E)</a></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Creations Grid (Specials) -->
+    <section id="featured" class="teas-section teas-section__featured">
+      <div class="teas-section__inner">
+        <h5 class="section-heading-serif reveal">Specials</h5>
+        
+        <div class="featured-grid">
+          <!-- Item 1: Legendary Classic Cadbee -->
+          <div class="featured-card reveal">
+            <div class="featured-card__image-wrapper">
+              <img src="/shake.jpg" alt="Legendary Classic Cadbee" class="featured-img" loading="lazy">
+            </div>
+            <div class="featured-card__content">
+              <h3>Legendary Classic Cadbee</h3>
+              <p>Our famous signature thick chocolate shake. A velvety smooth, ultra-rich blend of cream and premium chocolate that defines the chocolate experience.</p>
+              <div class="featured-footer">
+                <span class="featured-price">₹120</span>
+                <button class="btn-add-to-cart" data-id="sig-cadbee" data-name="Legendary Classic Cadbee" data-price="120">+ Add</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Double Cheese Melt Burger -->
+          <div class="featured-card reveal">
+            <div class="featured-card__image-wrapper">
+              <img src="/burger.jpg" alt="Double Cheese Melt Burger" class="featured-img" loading="lazy">
+            </div>
+            <div class="featured-card__content">
+              <h3>Double Cheese Melt Burger</h3>
+              <p>A towering double-patty vegetarian burger loaded with a cheese melt, crisp lettuce, tandoori sauce, and finished with a crown of crispy french fries.</p>
+              <div class="featured-footer">
+                <span class="featured-price">₹140</span>
+                <button class="btn-add-to-cart" data-id="sig-burger" data-name="Double Cheese Melt Burger" data-price="140">+ Add</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: Triangular Garlic Bread Pull -->
+          <div class="featured-card reveal">
+            <div class="featured-card__image-wrapper">
+              <img src="/garlic_bread.jpg" alt="Triangular Garlic Bread Pull" class="featured-img" loading="lazy">
+            </div>
+            <div class="featured-card__content">
+              <h3>Triangular Garlic Bread Pull</h3>
+              <p>Golden-baked triangular sourdough garlic bread loaded with pull-apart mozzarella cheese, fresh herbs, and served with a zesty garlic dip.</p>
+              <div class="featured-footer">
+                <span class="featured-price">₹150</span>
+                <button class="btn-add-to-cart" data-id="sig-garlic-bread" data-name="Triangular Garlic Bread Pull" data-price="150">+ Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section (Split Menu columns containing breakfast and continental dining) -->
+    <section id="menu" class="teas-section teas-section__menu">
+      <div class="teas-section__inner">
+        <h5 class="section-heading-serif reveal">Menu</h5>
+        
+        <div class="teas-menu__dinner teas-menu reveal">
+          <div class="teas-menu__headers">
+            <h6>Savory Bites & Snacking</h6>
+            <h6>Cadbee & Thick Shakes</h6>
+          </div>
+          
+          <div class="teas-menu__list-container">
+            <!-- Left: Savory Bites & Snacking -->
+            <ul class="teas-menu__list">
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Classic Veg Burger</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹90</span>
+                    <button class="btn-add-to-cart-small" data-id="sav-classicburger" data-name="Classic Veg Burger" data-price="90">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Classic single-patty veg burger with fresh onion, tomato, and signature mayo.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Tandoori Paneer Burger</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹130</span>
+                    <button class="btn-add-to-cart-small" data-id="sav-paneerburger" data-name="Tandoori Paneer Burger" data-price="130">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Spiced tandoori paneer patty with mint mayo, capsicum, and sliced onions.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Tandoori Cheese Momos</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹120</span>
+                    <button class="btn-add-to-cart-small" data-id="sav-cheesemomos" data-name="Tandoori Cheese Momos" data-price="120">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Fried momos tossed in rich tandoori paste and topped with liquid cheese sauce.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Classic Margherita Pizza</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹160</span>
+                    <button class="btn-add-to-cart-small" data-id="sav-margheritapizza" data-name="Classic Margherita Pizza" data-price="160">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Thin-crust pizza loaded with house tomato sauce, fresh mozzarella, and basil.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Spicy Jalapeno Burger</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹120</span>
+                    <button class="btn-add-to-cart-small" data-id="sav-jalapenoburger" data-name="Spicy Jalapeno Burger" data-price="120">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Crispy patty topped with tangy jalapenos, melted cheese slice, and hot chili sauce.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Peri Peri French Fries</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹100</span>
+                    <button class="btn-add-to-cart-small" data-id="sav-periperifries" data-name="Peri Peri French Fries" data-price="100">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Golden crispy french fries tossed in spicy peri-peri seasoning dust.</p>
+              </li>
+            </ul>
+
+            <!-- Right: Cadbee & Thick Shakes -->
+            <ul class="teas-menu__list">
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Classic Cadbee</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹110</span>
+                    <button class="btn-add-to-cart-small" data-id="shk-classiccadbee" data-name="Classic Cadbee" data-price="110">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">The famous rich, thick and smooth chocolate blend that defines our cafe.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Choco Chips Cadbee</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹130</span>
+                    <button class="btn-add-to-cart-small" data-id="shk-chocochipscadbee" data-name="Choco Chips Cadbee" data-price="130">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Our signature Cadbee shake loaded with crunchy dark chocolate chips.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Kitkat Cadbee</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹140</span>
+                    <button class="btn-add-to-cart-small" data-id="shk-kitkatcadbee" data-name="Kitkat Cadbee" data-price="140">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Thick Cadbee shake blended with crushed Kitkat bars and chocolate drizzle.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Hazelnut Cadbee</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹150</span>
+                    <button class="btn-add-to-cart-small" data-id="shk-hazelnutcadbee" data-name="Hazelnut Cadbee" data-price="150">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Signature Cadbee infused with roasted hazelnut syrup for a nutty twist.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">White Chocolate Cadbee</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹130</span>
+                    <button class="btn-add-to-cart-small" data-id="shk-whitecadbee" data-name="White Chocolate Cadbee" data-price="130">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Smooth, rich white chocolate blend for a sweet vanilla-cocoa profile.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Combo Cadbee</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹160</span>
+                    <button class="btn-add-to-cart-small" data-id="shk-combocadbee" data-name="Combo Cadbee" data-price="160">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">A layered indulgence featuring half white chocolate and half milk chocolate Cadbee.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Extra Row for specialty drinks & diet notes -->
+        <div class="teas-menu__extra-row reveal">
+          <div class="teas-menu__dessert teas-menu">
+            <div class="teas-menu__headers">
+              <h6>Specialty Mastanis</h6>
+            </div>
+            <ul class="teas-menu__list single-column">
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Mango Mastani</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹140</span>
+                    <button class="btn-add-to-cart-small" data-id="mas-mangomastani" data-name="Mango Mastani" data-price="140">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Rich Alphonso mango pulp blended thick, topped with vanilla ice cream and dry fruits.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Pista Mastani</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹150</span>
+                    <button class="btn-add-to-cart-small" data-id="mas-pistamastani" data-name="Pista Mastani" data-price="150">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Creamy pistachio milkshake topped with premium pistachio ice cream and silver flakes.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Strawberry Mastani</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹130</span>
+                    <button class="btn-add-to-cart-small" data-id="mas-strawberrymastani" data-name="Strawberry Mastani" data-price="130">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Luscious strawberry shake layered with vanilla ice cream and strawberry compote.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Dark Chocolate Mastani</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹160</span>
+                    <button class="btn-add-to-cart-small" data-id="mas-chocomastani" data-name="Dark Chocolate Mastani" data-price="160">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Thick dark chocolate shake loaded with chocolate ice cream and brownie crumbs.</p>
+              </li>
+            </ul>
+          </div>
+          
+          <div class="teas-menu__fondue teas-callout teas-menu has-image-badge">
+            <div class="custom-cake-card">
+              <!-- Placeholder styled box -->
+              <div class="image-placeholder-box circle">
+                <span class="placeholder-icon">🌱</span>
+              </div>
+              <div class="custom-cake-content">
+                <h3>Jain Options Available!<span>Custom Prep</span></h3>
+                <p>We respect your culinary preferences. We prepare Jain veg burgers, pizzas, and french fries separately with custom Jain-friendly sauces. Please inform our servers when placing your order.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beverages Section (Three Columns to represent shakes, coffees, and coolers) -->
+    <section id="beverages" class="teas-section teas-section__beverages">
+      <div class="teas-section__inner">
+        <div class="reveal" style="text-align: center; margin-bottom: 3.5rem;">
+          <h5 class="section-heading-serif">Drinks</h5>
+        </div>
+        
+        <div class="teas-menu--three-column reveal">
+          <!-- Milkshakes & Coolers -->
+          <div class="teas-menu__category">
+            <div class="teas-menu__headers">
+              <h6>Milkshakes & Coolers</h6>
+            </div>
+            <ul class="teas-menu__list">
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Oreo Cookies Shake</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹120</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-oreoshake" data-name="Oreo Cookies Shake" data-price="120">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Creamy milkshake blended with cookies and cream, topped with Oreo crumbs.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Butterscotch Shake</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹110</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-butterscotch" data-name="Butterscotch Shake" data-price="110">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Sweet butterscotch crunch blended with milk and vanilla gelato.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Blackcurrant Slurpee</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹90</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-blackcurrant" data-name="Blackcurrant Slurpee" data-price="90">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Tangy and sweet frozen crushed ice infused with dark blackcurrant nectar.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Mint Lime Cooler</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹80</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-mintlime" data-name="Mint Lime Cooler" data-price="80">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">A refreshing splash of muddled mint, fresh lime juice, and sparkling soda.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Blue Lagoon Mocktail</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹95</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-bluelagoon" data-name="Blue Lagoon Mocktail" data-price="95">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Vibrant blue curaçao syrup mixed with lime, mint, and carbonated soda.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Watermelon Splash</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹90</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-watermelon" data-name="Watermelon Splash" data-price="90">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Fresh watermelon syrup, lime, and crushed ice splash to beat the heat.</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Hot & Cold Coffees -->
+          <div class="teas-menu__category">
+            <div class="teas-menu__headers">
+              <h6>Hot & Cold Coffees</h6>
+            </div>
+            <ul class="teas-menu__list">
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Signature Cold Coffee</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹100</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-coldcoffee" data-name="Signature Cold Coffee" data-price="100">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Classic blended cold coffee, whipped thick with rich espresso and milk.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Cadbee Coffee Shake</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹130</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-cadbeecoffee" data-name="Cadbee Coffee Shake" data-price="130">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Our signature thick chocolate Cadbee blended with a shot of strong espresso.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Hot Espresso Double</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹80</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-espresso" data-name="Hot Espresso Double" data-price="80">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">A strong double-shot of hand-pulled espresso with a rich crema layer.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Café Latte</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹110</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-latte" data-name="Café Latte" data-price="110">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Double espresso topped with steamed milk and a thin layer of microfoam.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Iced Americano</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹90</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-americano" data-name="Iced Americano" data-price="90">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Espresso double shot poured over ice and chilled water for a clean kick.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Cappuccino</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹100</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-cappuccino" data-name="Cappuccino" data-price="100">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Espresso blended with equal parts steamed milk and rich, pillowy milk foam.</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Hot Chocolates & Exotics -->
+          <div class="teas-menu__category">
+            <div class="teas-menu__headers">
+              <h6>Hot Chocolates & Exotics</h6>
+            </div>
+            <ul class="teas-menu__list">
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Classic Hot Chocolate</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹120</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-hotchocolate" data-name="Classic Hot Chocolate" data-price="120">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Rich hot cocoa brewed thick with real milk chocolate buttons.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Hazelnut Hot Chocolate</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹145</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-hazelnuthot" data-name="Hazelnut Hot Chocolate" data-price="145">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Thick hot chocolate infused with sweet, roasted hazelnut syrup.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Cardamom Masala Chai</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹60</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-masalachai" data-name="Cardamom Masala Chai" data-price="60">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Brewed black tea leaves boiled with fresh milk, ginger, and cardamom.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Saffron Almond Milk</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹130</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-saffronmilk" data-name="Saffron Almond Milk" data-price="130">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Aromatic saffron strands steeped with hot almond milk and crushed almonds.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Peach Iced Tea</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹90</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-peachiced" data-name="Peach Iced Tea" data-price="90">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">Chilled brewed black tea shaken with sweet peach syrup and mint leaves.</p>
+              </li>
+              <li>
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Green Tea Jasmine</span>
+                  <span class="menu-item-price-wrapper">
+                    <span class="menu-item-price">₹80</span>
+                    <button class="btn-add-to-cart-small" data-id="bev-greentea" data-name="Green Tea Jasmine" data-price="80">+</button>
+                  </span>
+                </div>
+                <p class="menu-item-desc">A light, refreshing cup of organic green tea infused with jasmine blossoms.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+ 
+        <div class="teas-menu--two-column-odd reveal">
+          <!-- Left side: Diner Snacks Card -->
+          <div class="teas-menu__category">
+            <div class="teas-menu__headers">
+              <h6>Gourmet Platters & Combos</h6>
+            </div>
+            <div class="savory-card">
+              <img src="/table_spread.jpg" alt="Café Beyond Temptation Food Feasts" class="savory-card-img" style="width: 100%; height: 170px; object-fit: cover; border: 1px solid var(--color-border);" loading="lazy">
+              <div class="savory-card-content">
+                <div class="savory-card-header">
+                  <p>Gather round for a chocolatey and savory feast. Pair our signature burgers with piping hot pizzas, crispy fries, and our legendary Cadbee shakes.</p>
+                  <div class="savory-buttons">
+                    <button class="btn-add-to-cart-small" data-id="sav-pizzashakecombo" data-name="Pizza & Cadbee Combo" data-price="280" title="Add Pizza & Cadbee Combo (₹280)">+ Pizza & Cadbee Combo (₹280)</button>
+                    <button class="btn-add-to-cart-small" data-id="sav-burgerfriescombo" data-name="Burger & Fries Combo" data-price="180" title="Add Burger & Fries Combo (₹180)">+ Burger & Fries Combo (₹180)</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Styled border-frame box indicating the full menu copy is downloadable/viewable -->
+          <div class="teas-menu-meta-box">
+            <h4>Dietary Note</h4>
+            <p>All prices are inclusive of GST. Please inform us about any food allergies. Customizations like extra melted cheese slices, liquid cheese drizzle, or whole wheat breads are available upon request.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer / Location & Booking Info -->
+    <footer id="contact" class="teas-footer">
+      <div class="teas-footer__inner">
+        <div class="footer-col brand-info">
+          <h2>BEYOND TEMPTATION</h2>
+          <p>Hanuman Road's premium chocolate shake and fast food destination in Vile Parle East.</p>
+        </div>
+        <div class="footer-col location-info">
+          <h3>Location</h3>
+          <p>Hanuman Road, Opposite IDBI Bank,<br>Vile Parle East, Mumbai, Maharashtra - 400057</p>
+          <!-- Google Maps Iframe Embed -->
+          <div class="maps-container" style="margin-top: 1rem; border-radius: 8px; overflow: hidden; border: 1px solid var(--color-border-muted);">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.835467389146!2d72.84622157622802!3d19.103196236968037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c90002f1b1b7%3A0x15a8c24f6ced6689!2sBeyond%20Temptation!5e0!3m2!1sen!2sin!4v1719480000000!5m2!1sen!2sin" width="100%" height="150" style="border:0; display: block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+        <div class="footer-col hours-info">
+          <h3>Contact</h3>
+          <p>Phone: +91 98927 22121<br>Email: contact@beyondtemptationvp.in</p>
+        </div>
+      </div>
+      <div class="footer-disclaimer">
+        <p>&copy; 2026 CAFÉ BEYOND TEMPTATION. All rights reserved. Authorized Franchisee: K N Foods Ventures LLP. GST NO: 27ABEFK1762G1ZD.</p>
+      </div>
+    </footer>
+
+    <!-- Cart Drawer Sidebar -->
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+    <div class="teas-cart-drawer" id="cartDrawer">
+      <div class="cart-drawer-header">
+        <h3>Your Cart</h3>
+        <button class="btn-close-drawer" id="closeCart" aria-label="Close Cart">&times;</button>
+      </div>
+      
+      <div class="cart-drawer-body">
+        <ul class="cart-items-list" id="cartItemsList">
+          <!-- Injected dynamically by JS -->
+          <li class="empty-cart-message">Your cart is currently empty.</li>
+        </ul>
+      </div>
+      
+      <div class="cart-drawer-footer">
+        <div class="cart-total-row">
+          <span>Subtotal</span>
+          <span class="total-amount" id="cartTotalAmount">₹0</span>
+        </div>
+        <button class="btn-checkout" id="checkoutBtn" disabled>Proceed to Checkout</button>
+      </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-backdrop" id="checkoutModal">
+      <div class="checkout-modal-content">
+        <button class="btn-close-modal" id="closeCheckout" aria-label="Close Checkout">&times;</button>
+        
+        <div class="checkout-modal-body" id="checkoutModalBody">
+          <!-- Step 1: Form -->
+          <div class="checkout-form-step" id="checkoutFormStep">
+            <h3>Checkout</h3>
+            <form id="orderForm">
+              <div class="form-group">
+                <label for="orderName">Full Name</label>
+                <input type="text" id="orderName" required placeholder="e.g. Amit Sharma">
+              </div>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="orderPhone">Phone Number</label>
+                  <input type="tel" id="orderPhone" required placeholder="e.g. +91 98765 43210">
+                </div>
+                <div class="form-group">
+                  <label for="orderOption">Option</label>
+                  <select id="orderOption" required>
+                    <option value="delivery" selected>Home Delivery (Vile Parle East)</option>
+                    <option value="pickup">Self-Pickup at Cafe</option>
+                  </select>
+                </div>
+              </div>
+              
+              <div class="form-group" id="deliveryAddressGroup">
+                <label for="orderAddress">Delivery Address</label>
+                <textarea id="orderAddress" rows="3" required placeholder="Your address in Vile Parle East..."></textarea>
+              </div>
+              
+              <div class="form-group">
+                <label for="orderNotes">Special Instructions / Jain Prep Request</label>
+                <textarea id="orderNotes" rows="2" placeholder="e.g. Make burger extra spicy, send cutleries..."></textarea>
+              </div>
+              
+              <div class="checkout-summary-box">
+                <h4>Order Summary</h4>
+                <div class="summary-total-row">
+                  <span>Grand Total</span>
+                  <span id="checkoutTotalAmount">₹0</span>
+                </div>
+              </div>
+              
+              <button type="submit" class="btn-primary-diner btn-block">Place Order</button>
+            </form>
+          </div>
+
+          <!-- Step 2: Receipt (shown after placing order) -->
+          <div class="checkout-receipt-step" id="checkoutReceiptStep" style="display: none;">
+            <!-- Receipt injected dynamically by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="teas-toast" id="teasToast">Item added to cart</div>
+
+    <!-- WhatsApp Chatbot Popup -->
+    <div class="whatsapp-bot-container" id="whatsappBotContainer">
+      <button class="whatsapp-bot-trigger" id="whatsappBotTrigger" aria-label="Open WhatsApp Chatbot">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.625 1.451 5.436 0 9.851-4.411 9.855-9.845.002-2.634-1.02-5.11-2.881-6.974C16.38 1.942 13.9 .918 11.267.917c-5.441 0-9.859 4.418-9.863 9.853-.001 1.562.415 3.09 1.202 4.473l-.992 3.613 3.705-.972zm11.201-7.234c-.313-.156-1.849-.912-2.132-1.015-.283-.103-.49-.156-.696.156-.206.313-.8.156-.98.313-.18.156-.36.156-.673 0-.313-.156-1.32-.486-2.515-1.55-.93-.83-1.558-1.856-1.74-2.17-.18-.313-.019-.483.137-.638.14-.14.313-.365.47-.547.156-.182.206-.313.31-.52.103-.208.051-.39-.026-.547-.077-.156-.696-1.68-.953-2.3-.25-.603-.503-.52-.696-.53-.18-.01-.387-.01-.593-.01-.206 0-.54.077-.822.387-.283.31-1.08 1.056-1.08 2.575 0 1.52 1.107 2.981 1.262 3.19.156.208 2.18 3.328 5.28 4.664.737.318 1.312.507 1.761.65.74.235 1.413.201 1.945.122.593-.087 1.849-.757 2.112-1.451.264-.694.264-1.288.186-1.415-.078-.125-.283-.203-.596-.36z"/></svg>
+      </button>
+      <div class="whatsapp-chat-bubble" id="whatsappChatBubble">
+        <div class="chat-header">
+          <div class="chat-avatar">☕</div>
+          <div class="chat-status-info">
+            <h4>BT Assistant</h4>
+            <span>Replies instantly</span>
+          </div>
+          <button class="btn-close-chat" id="closeChatBot" aria-label="Close Chatbox">&times;</button>
+        </div>
+        <div class="chat-body" id="chatBotBody">
+          <!-- Initial bot message -->
+          <div class="chat-msg bot">
+            <p>Hey there! Welcome to Café Beyond Temptation (Vile Parle East) 🍫</p>
+          </div>
+          <div class="chat-msg bot">
+            <p>How can I help you today?</p>
+          </div>
+          <div class="chat-options" id="chatOptions">
+            <button class="chat-opt-btn" data-action="timings">🕒 Check Timings</button>
+            <button class="chat-opt-btn" data-action="address">📍 Cafe Location</button>
+            <button class="chat-opt-btn" data-action="menu">📋 View Full Menu</button>
+            <button class="chat-opt-btn" data-action="human">💬 WhatsApp Barista</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
